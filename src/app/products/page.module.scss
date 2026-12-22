@@ -1,0 +1,31 @@
+
+.productsPage {
+  padding-top: 65px;
+}
+
+.pageHeader {
+  margin-bottom: 35px;
+
+  h1 {
+    font-size: 44px;
+    font-weight: 750;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #222;
+  }
+
+  p {
+    font-size: 16px;
+    color: #666;
+  }
+}
+
+@media (max-width: 600px) {
+  .productsPage {
+    padding-top: 40px;
+  }
+
+  .pageHeader h1 {
+    font-size: 32px;
+  }
+}
